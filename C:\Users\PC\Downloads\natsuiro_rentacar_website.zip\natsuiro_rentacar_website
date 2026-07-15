@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="沖縄・那覇空港周辺で格安レンタカーならナツイロレンタカー。24時間無人貸出対応。観光・出張・長期利用に便利です。">
+  <title>ナツイロレンタカー｜沖縄・那覇空港周辺の格安レンタカー</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">N</span>
+        <span>
+          <strong>ナツイロレンタカー</strong>
+          <small>沖縄・那覇空港周辺</small>
+        </span>
+      </a>
+      <nav class="desktop-nav" aria-label="メインナビゲーション">
+        <a href="#features">特徴</a>
+        <a href="#price">料金</a>
+        <a href="#flow">ご利用方法</a>
+        <a href="#faq">よくある質問</a>
+        <a href="#contact" class="nav-cta">予約・お問い合わせ</a>
+      </nav>
+      <button class="menu-button" aria-label="メニューを開く" aria-expanded="false">☰</button>
+    </div>
+    <div class="mobile-nav">
+      <a href="#features">特徴</a>
+      <a href="#price">料金</a>
+      <a href="#flow">ご利用方法</a>
+      <a href="#faq">よくある質問</a>
+      <a href="#contact">予約・お問い合わせ</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">OKINAWA RENT-A-CAR</p>
+          <h1>沖縄で格安に車を借りるなら<br><span>ナツイロレンタカー</span></h1>
+          <p class="hero-lead">那覇空港周辺で、早朝・深夜にも便利な24時間無人貸出に対応。沖縄観光、出張、長期滞在をもっと自由に。</p>
+          <div class="hero-badges">
+            <span>24時間無人貸出</span>
+            <span>税込の明朗料金</span>
+            <span>長期利用歓迎</span>
+          </div>
+          <div class="hero-actions">
+            <a class="button primary" href="tel:07091376007">電話で問い合わせ</a>
+            <a class="button secondary" href="#line">LINEで問い合わせ</a>
+          </div>
+          <p class="phone-note">TEL：070-9137-6007</p>
+        </div>
+
+        <div class="hero-card">
+          <p class="card-label">LIGHT CAR</p>
+          <h2>軽自動車 24時間</h2>
+          <div class="price-highlight"><span>税込</span><strong>5,000</strong><em>円</em></div>
+          <ul>
+            <li>6時間 3,000円</li>
+            <li>12時間 4,000円</li>
+            <li>以後1日ごと 4,500円</li>
+          </ul>
+          <a href="#price" class="text-link">料金表を見る →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-info">
+      <div class="container quick-grid">
+        <div><strong>貸出エリア</strong><span>那覇空港周辺・沖縄本島</span></div>
+        <div><strong>営業時間</strong><span>24時間無人貸出対応</span></div>
+        <div><strong>予約・相談</strong><span>電話・LINE・Instagram</span></div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">WHY NATSU-IRO</p>
+          <h2>ナツイロレンタカーが選ばれる理由</h2>
+          <p>シンプルで分かりやすく、沖縄滞在をスムーズにするレンタカーサービスです。</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="icon">24</div>
+            <h3>24時間無人貸出</h3>
+            <p>早朝便・深夜便にも対応しやすく、対面手続きの待ち時間を抑えられます。</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon">¥</div>
+            <h3>格安・明朗料金</h3>
+            <p>税込料金を事前に提示。短時間から1日単位まで、用途に合わせて選べます。</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon">✈</div>
+            <h3>那覇空港周辺で便利</h3>
+            <p>沖縄旅行のスタート地点として使いやすい、那覇空港周辺エリアに対応します。</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon">∞</div>
+            <h3>長期利用も歓迎</h3>
+            <p>観光、帰省、ビジネス、滞在中の移動など、幅広い目的にご利用いただけます。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="price" class="section section-soft">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">PRICE</p>
+          <h2>貸渡料金（税込）</h2>
+          <p>予約時に表示・ご案内した料金をもって確定します。</p>
+        </div>
+        <div class="price-grid">
+          <article class="price-card recommended">
+            <div class="ribbon">おすすめ</div>
+            <h3>軽自動車</h3>
+            <div class="big-price"><strong>5,000</strong><span>円／24時間</span></div>
+            <dl>
+              <div><dt>6時間</dt><dd>3,000円</dd></div>
+              <div><dt>12時間</dt><dd>4,000円</dd></div>
+              <div><dt>以後1日ごと</dt><dd>4,500円</dd></div>
+              <div><dt>超過1時間</dt><dd>1,000円</dd></div>
+            </dl>
+          </article>
+          <article class="price-card">
+            <h3>コンパクトカー</h3>
+            <div class="big-price"><strong>7,000</strong><span>円／24時間</span></div>
+            <dl>
+              <div><dt>6時間</dt><dd>4,000円</dd></div>
+              <div><dt>12時間</dt><dd>5,500円</dd></div>
+              <div><dt>以後1日ごと</dt><dd>6,000円</dd></div>
+              <div><dt>超過1時間</dt><dd>1,200円</dd></div>
+            </dl>
+          </article>
+        </div>
+
+        <div class="option-box">
+          <h3>オプション料金（税込）</h3>
+          <div class="option-grid">
+            <div><span>チャイルドシート</span><strong>1日 1,000円</strong></div>
+            <div><span>ジュニアシート</span><strong>1日 500円</strong></div>
+            <div><span>ペット用ケージ</span><strong>1日 1,500円</strong></div>
+            <div><span>免責補償制度</span><strong>1日 1,100円</strong></div>
+          </div>
+        </div>
+
+        <div class="notes">
+          <p>※料金はすべて税込です。需要状況、季節、曜日、時間帯、予約状況等により変動する場合があります。</p>
+          <p>※事故等により営業に支障が生じた場合、NOCとして自走可能20,000円、自走不能50,000円をご負担いただく場合があります。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="flow" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">HOW TO USE</p>
+          <h2>ご利用の流れ</h2>
+          <p>予約から返却まで、分かりやすい4ステップ。</p>
+        </div>
+        <div class="flow-grid">
+          <article><span>01</span><h3>お問い合わせ・予約</h3><p>電話、LINE、Instagramから利用日時と希望車種をご連絡ください。</p></article>
+          <article><span>02</span><h3>本人確認・お支払い</h3><p>運転免許証等を確認し、料金と受取方法をご案内します。</p></article>
+          <article><span>03</span><h3>車両を受け取る</h3><p>指定方法で解錠し、車両状態を確認してからご出発ください。</p></article>
+          <article><span>04</span><h3>指定場所へ返却</h3><p>満タン給油後、指定場所に駐車・施錠し、鍵を返却します。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark">
+      <div class="container access-grid">
+        <div>
+          <p class="eyebrow">ACCESS</p>
+          <h2>営業所情報</h2>
+          <dl class="company-info">
+            <div><dt>事業者名</dt><dd>ナツイロレンタカー</dd></div>
+            <div><dt>営業所</dt><dd>沖縄県うるま市石川東恩納541-19</dd></div>
+            <div><dt>電話番号</dt><dd><a href="tel:07091376007">070-9137-6007</a></dd></div>
+            <div><dt>貸出方式</dt><dd>24時間無人貸出対応</dd></div>
+          </dl>
+          <a class="button light" href="https://share.google/fM1DsH6snr2xnOB8Y" target="_blank" rel="noopener">Googleで確認する</a>
+        </div>
+        <div class="map-placeholder">
+          <div>
+            <span>OKINAWA</span>
+            <strong>那覇空港周辺・うるま市</strong>
+            <p>具体的な貸出場所は、ご予約確定後にご案内します。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container narrow">
+        <div class="section-heading">
+          <p class="eyebrow">FAQ</p>
+          <h2>よくある質問</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>深夜や早朝でも利用できますか？</summary>
+            <p>24時間無人貸出に対応しています。利用方法や受取場所は予約確定後にご案内します。</p>
+          </details>
+          <details>
+            <summary>支払い方法は何がありますか？</summary>
+            <p>ご予約時に利用可能な支払い方法をご案内します。詳細は電話またはLINEでお問い合わせください。</p>
+          </details>
+          <details>
+            <summary>免責補償制度は利用できますか？</summary>
+            <p>1日1,100円（税込）で加入できます。補償範囲や適用条件は予約時にご確認ください。</p>
+          </details>
+          <details>
+            <summary>ペットを同乗させられますか？</summary>
+            <p>ペット用ケージの利用など、所定の条件があります。事前に必ずご相談ください。</p>
+          </details>
+          <details>
+            <summary>燃料はどうすればよいですか？</summary>
+            <p>原則として満タン貸し・満タン返しです。返却前に給油をお願いします。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-copy">
+            <p class="eyebrow">RESERVATION</p>
+            <h2>ご予約・お問い合わせ</h2>
+            <p>利用希望日時、返却日時、希望車種、利用人数をお知らせください。</p>
+            <div class="contact-buttons">
+              <a class="button primary" href="tel:07091376007">070-9137-6007</a>
+              <a class="button instagram" href="https://www.instagram.com/natsuiro_rental_car.okinawa?igsh=OWIxbzZ0bGw1cnZ5" target="_blank" rel="noopener">Instagram</a>
+              <a class="button tiktok" href="https://www.tiktok.com/@natsuiro_rentalcar?_r=1&_t=ZS-982hwy3OjMP" target="_blank" rel="noopener">TikTok</a>
+            </div>
+          </div>
+          <div id="line" class="line-box">
+            <img src="assets/line_qr.jpg" alt="ナツイロレンタカー LINE友だち追加QRコード">
+            <div>
+              <strong>LINEから簡単予約</strong>
+              <p>QRコードを読み取り、友だち追加後にお問い合わせください。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="legal">
+      <div class="container">
+        <p>掲載内容は予告なく変更する場合があります。正式な料金・補償内容・貸渡条件は、予約時の案内および貸渡約款をご確認ください。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>ナツイロレンタカー</strong>
+        <p>沖縄・那覇空港周辺の格安レンタカー</p>
+      </div>
+      <div class="footer-links">
+        <a href="#price">料金</a>
+        <a href="#flow">ご利用方法</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">お問い合わせ</a>
+      </div>
+      <small>© <span id="year"></span> Natsuiro Rent-a-Car. All Rights Reserved.</small>
+    </div>
+  </footer>
+
+  <a class="floating-call" href="tel:07091376007" aria-label="電話する">☎</a>
+  <script src="script.js"></script>
+</body>
+</html>
+
+ナツイロレンタカー Webサイト
+
+使い方
+1. index.html / style.css / script.js / assets フォルダを同じ階層でサーバーへアップロードしてください。
+2. index.htmlをブラウザで開くだけでも確認できます。
+3. LINEのQR画像は assets/line_qr.jpg です。
+
+公開前に確認する項目
+- Googleマップの共有リンクが正式な店舗リンクか
+- 利用可能な支払方法
+- 免責補償とNOCの正式条件
+- 那覇空港周辺の具体的な貸渡場所
+- 許可取得後の許可番号等の掲載
+
+const btn=document.querySelector('.menu-button');const nav=document.querySelector('.mobile-nav');btn?.addEventListener('click',()=>{const open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));});document.querySelectorAll('.mobile-nav a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));document.getElementById('year').textContent=new Date().getFullYear();
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Noto Sans JP",sans-serif;color:#173042;background:#fff;line-height:1.75}a{text-decoration:none;color:inherit}.container{width:min(1120px,calc(100% - 40px));margin:0 auto}.narrow{width:min(820px,calc(100% - 40px))}.site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(17,54,76,.08)}.header-inner{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px}.brand-mark{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#ff7a59,#ffbd59);color:#fff;font-weight:800;font-size:22px}.brand strong{display:block;font-size:16px}.brand small{display:block;color:#6a7f8d;font-size:11px}.desktop-nav{display:flex;align-items:center;gap:26px;font-size:14px;font-weight:600}.desktop-nav a:hover{color:#ff6d4a}.nav-cta{padding:11px 18px;border-radius:999px;background:#ff6d4a;color:white}.menu-button{display:none;background:none;border:0;font-size:28px}.mobile-nav{display:none;flex-direction:column;padding:12px 20px 20px;background:#fff;border-top:1px solid #edf2f5}.mobile-nav a{padding:10px 0}.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#0b3b52,#11728d);color:#fff;padding:100px 0 88px}.hero:before{content:"";position:absolute;inset:-20%;background:radial-gradient(circle at 20% 20%,rgba(255,189,89,.25),transparent 34%),radial-gradient(circle at 80% 30%,rgba(79,202,215,.22),transparent 30%),linear-gradient(120deg,transparent 54%,rgba(255,255,255,.05) 54% 57%,transparent 57%)}.hero-grid{position:relative;display:grid;grid-template-columns:1.35fr .65fr;gap:60px;align-items:center}.eyebrow{margin:0 0 12px;color:#ffbd59;font-size:12px;font-weight:800;letter-spacing:.18em}.hero h1{font-size:clamp(36px,5vw,66px);line-height:1.25;margin:0 0 22px}.hero h1 span{color:#ffbd59}.hero-lead{max-width:720px;font-size:18px;color:#e2f1f5}.hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}.hero-badges span{padding:8px 13px;border:1px solid rgba(255,255,255,.28);border-radius:999px;background:rgba(255,255,255,.07);font-size:13px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.button{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border-radius:12px;font-weight:700;transition:.2s}.button:hover{transform:translateY(-2px)}.button.primary{background:#ff6d4a;color:#fff;box-shadow:0 12px 30px rgba(255,109,74,.28)}.button.secondary{border:1px solid rgba(255,255,255,.5);color:#fff}.button.light{background:#fff;color:#0d4258}.phone-note{font-weight:700;margin-top:14px}.hero-card{background:#fff;color:#173042;border-radius:24px;padding:30px;box-shadow:0 20px 50px rgba(0,0,0,.2)}.card-label{font-size:12px;letter-spacing:.16em;color:#6f8794}.hero-card h2{font-size:22px;margin:4px 0 10px}.price-highlight{display:flex;align-items:baseline;gap:5px;color:#ff6d4a}.price-highlight span{font-size:12px}.price-highlight strong{font-size:52px;line-height:1}.price-highlight em{font-style:normal;font-weight:700}.hero-card ul{padding-left:20px;color:#56707f}.text-link{font-weight:700;color:#0e7994}.quick-info{background:#fff;border-bottom:1px solid #edf2f5}.quick-grid{display:grid;grid-template-columns:repeat(3,1fr)}.quick-grid div{padding:24px 26px;border-right:1px solid #edf2f5}.quick-grid div:last-child{border-right:0}.quick-grid strong,.quick-grid span{display:block}.quick-grid strong{font-size:13px;color:#0e7994}.quick-grid span{font-size:15px}.section{padding:90px 0}.section-soft{background:#f4f8fa}.section-dark{background:#103e52;color:#fff}.section-heading{text-align:center;max-width:700px;margin:0 auto 48px}.section-heading h2{font-size:clamp(28px,4vw,42px);line-height:1.35;margin:0 0 12px}.section-heading p:last-child{color:#687f8d}.section-dark .eyebrow{color:#ffbd59}.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.feature-card{padding:28px;background:#fff;border:1px solid #e8eff2;border-radius:20px;box-shadow:0 12px 28px rgba(15,61,82,.06)}.feature-card .icon{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:#e8f7fa;color:#0e7994;font-weight:800;font-size:20px}.feature-card h3{margin:18px 0 8px}.feature-card p{font-size:14px;color:#6b808c;margin:0}.price-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:900px;margin:0 auto}.price-card{position:relative;background:#fff;border-radius:22px;padding:34px;border:1px solid #e4ecef}.price-card.recommended{border:2px solid #ff7a59}.ribbon{position:absolute;right:18px;top:18px;padding:5px 10px;border-radius:999px;background:#ffede8;color:#ff6d4a;font-size:12px;font-weight:800}.price-card h3{font-size:24px;margin:0 0 12px}.big-price{display:flex;align-items:baseline;gap:8px;margin-bottom:22px}.big-price strong{font-size:46px;color:#0e7994}.big-price span{font-size:14px;color:#637c8a}.price-card dl{margin:0}.price-card dl div{display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid #edf2f4}.price-card dt{color:#6a7f8d}.price-card dd{font-weight:700}.option-box{max-width:900px;margin:26px auto 0;background:#fff;border-radius:18px;padding:28px;border:1px solid #e4ecef}.option-box h3{margin-top:0}.option-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px}.option-grid div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed #dce6ea}.notes{max-width:900px;margin:18px auto 0;font-size:12px;color:#708491}.flow-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.flow-grid article{padding:24px;border-radius:18px;background:#fff;border:1px solid #e6eef1}.flow-grid span{font-weight:800;color:#ff6d4a}.flow-grid h3{margin:8px 0}.flow-grid p{font-size:14px;color:#6a7f8d}.access-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.company-info{margin:26px 0}.company-info div{display:grid;grid-template-columns:110px 1fr;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.14)}.company-info dt{color:#9ec1ce}.company-info dd{margin:0}.map-placeholder{min-height:360px;border-radius:24px;display:grid;place-items:center;text-align:center;background:linear-gradient(135deg,rgba(255,189,89,.95),rgba(255,109,74,.92));color:#fff;position:relative;overflow:hidden}.map-placeholder:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 20%,rgba(255,255,255,.35),transparent 28%),linear-gradient(45deg,transparent 48%,rgba(255,255,255,.15) 49% 51%,transparent 52%)}.map-placeholder div{position:relative;padding:30px}.map-placeholder span{letter-spacing:.18em;font-size:12px}.map-placeholder strong{display:block;font-size:28px}.faq-list details{border-bottom:1px solid #dfe8ec;padding:18px 0}.faq-list summary{cursor:pointer;font-weight:700;list-style:none}.faq-list summary:after{content:"＋";float:right;color:#0e7994}.faq-list details[open] summary:after{content:"－"}.faq-list p{color:#627987}.contact-section{background:linear-gradient(180deg,#fff 0,#edf7fa 100%)}.contact-card{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;background:#fff;border-radius:28px;padding:42px;box-shadow:0 20px 50px rgba(16,62,82,.1)}.contact-copy h2{font-size:36px;margin:0 0 10px}.contact-buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.button.instagram{background:#d8437b;color:white}.button.tiktok{background:#111;color:white}.line-box{display:flex;align-items:center;gap:18px;padding:18px;border-radius:18px;background:#f2faf4}.line-box img{width:150px;height:150px;object-fit:cover;border-radius:10px}.line-box strong{font-size:18px}.line-box p{font-size:13px;color:#647b87}.legal{padding:26px 0;background:#f6f9fa;font-size:12px;color:#70818a}.site-footer{background:#0a2d3c;color:#fff;padding:42px 0}.footer-inner{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:end}.footer-inner strong{font-size:20px}.footer-inner p{margin:4px 0;color:#a9c3ce}.footer-links{display:flex;gap:18px}.footer-inner small{grid-column:1/-1;color:#8eabb7}.floating-call{position:fixed;right:20px;bottom:20px;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#ff6d4a;color:#fff;font-size:24px;box-shadow:0 10px 25px rgba(0,0,0,.2);z-index:90}@media(max-width:900px){.desktop-nav{display:none}.menu-button{display:block}.mobile-nav.open{display:flex}.hero{padding:70px 0}.hero-grid,.access-grid,.contact-card{grid-template-columns:1fr}.hero-card{max-width:460px}.feature-grid,.flow-grid{grid-template-columns:1fr 1fr}.quick-grid{grid-template-columns:1fr}.quick-grid div{border-right:0;border-bottom:1px solid #edf2f5}.line-box{justify-content:flex-start}}@media(max-width:620px){.container,.narrow{width:min(100% - 28px,1120px)}.hero h1{font-size:38px}.hero-lead{font-size:16px}.hero-actions,.contact-buttons{flex-direction:column}.button{width:100%}.feature-grid,.price-grid,.flow-grid,.option-grid{grid-template-columns:1fr}.section{padding:68px 0}.contact-card{padding:26px}.line-box{flex-direction:column;text-align:center}.line-box img{width:190px;height:190px}.footer-inner{grid-template-columns:1fr}.footer-links{flex-wrap:wrap}.quick-grid div{padding:18px 0}.price-highlight strong{font-size:44px}}
+Upload rental car website
